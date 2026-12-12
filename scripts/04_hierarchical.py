@@ -6,15 +6,17 @@ import xarray as xr
 
 from thesis.data.datasets import hotel_data, hotel_design, noshow_data, noshow_design
 from thesis.data.features import split
+from sklearn.metrics import log_loss
+
 from thesis.eval.metrics import bootstrap_diff, evaluate
 from thesis.models.hierarchical import codes, fit, online, predict, summarise, thin
 
 root = Path(__file__).resolve().parent.parent
 tables = root / "results/tables"
-datasets = {"noshow": (noshow_data, noshow_design, "2016-05-25", "LightGBM + isotonic", {"draws": 2000}),
-            "hotel": (hotel_data, hotel_design, "2016-12-31", "LightGBM", {"target_accept": 0.95, "tune": 2000})}
+datasets = {"noshow": (noshow_data, noshow_design, "2016-05-25", {"draws": 2000}),
+            "hotel": (hotel_data, hotel_design, "2016-12-31", {"target_accept": 0.95, "tune": 3000, "draws": 2000})}
 for name in sys.argv[1:] or datasets:
-    load, design, split_date, best, sampler = datasets[name]
+    load, design, split_date, sampler = datasets[name]
     d = load()
     df, y, people = d["df"], d["y"], d["people"]
     tr, te = (part.index for part in split(df, d["date"], split_date))
@@ -33,6 +35,8 @@ for name in sys.argv[1:] or datasets:
         thin(idata).to_netcdf(path)
     p_broken = predict(xr.open_dataset(path), X.loc[te], g_te)
     preds = pd.read_parquet(root / f"data/processed/preds_{name}.parquet")
+    # the comparison model is the baseline with the lowest test log loss
+    best = min(preds, key=lambda m: log_loss(y[te], preds[m]))
     preds["hierarchical Bayes"] = 1 - p_broken.mean(0)
     if name == "noshow":
         preds["hierarchical Bayes, online"] = 1 - online(p_broken, 1 - y[te].values, people[te].values,
