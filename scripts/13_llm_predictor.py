@@ -16,7 +16,7 @@ from thesis.eval.metrics import bootstrap_diff, evaluate
 # Run "submit" once, then "collect" when the batch has ended (usually within an hour).
 root = Path(__file__).resolve().parent.parent
 state = root / "data/processed/llm_batch.json"
-MODEL, N, SHOTS = "claude-opus-5-5", 1000, 50
+MODEL, N, SHOTS = "claude-opus-5-5", 500, 50
 SCHEMA = {"type": "object", "properties": {"probability": {"type": "number"}},
           "required": ["probability"], "additionalProperties": False}
 
@@ -45,7 +45,7 @@ PROMPTS = {"plain": None, "with context": CONTEXT}
 
 
 def params(system, row):
-    p = dict(model=MODEL, max_tokens=8000, output_config={"format": {"type": "json_schema", "schema": SCHEMA}},
+    p = dict(model=MODEL, max_tokens=8000, output_config={"effort": "low", "format": {"type": "json_schema", "schema": SCHEMA}},
              messages=[{"role": "user", "content": TASK.format(describe(row))}])
     if system:
         p["system"] = [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}]

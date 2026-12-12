@@ -8,7 +8,7 @@ import pandas as pd
 root = Path(__file__).resolve().parent.parent
 out_dir = root / "results/llm_analyst"
 out_dir.mkdir(parents=True, exist_ok=True)
-RUNS = 3
+RUNS = 2
 head = (root / "data/raw/KaggleV2-May-2016.csv").read_text().splitlines()[:16]
 PROMPT = ("I have a dataset of 110,527 medical appointments from public clinics in Vitória, Brazil (2016). "
           "The file is KaggleV2-May-2016.csv and these are its first rows:\n\n" + "\n".join(head) +
