@@ -1,0 +1,3 @@
+dataset,val_log_loss,n_estimators,verbose,random_state,learning_rate,num_leaves,min_child_samples
+noshow,0.4506040752501265,75,-1,0,0.05,63,100
+hotel,0.4518715009569992,23,-1,0,0.1,15,20
