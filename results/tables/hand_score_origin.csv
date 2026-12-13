@@ -1,0 +1,4 @@
+prior,a,b,prior mean,worth (visits)
+"hand-picked prior (2, 1)",2.0,1.0,0.6666666666666666,3.0
+prior learned from data,6.424844679219151,1.7519443197159046,0.7857417722355221,8.176788998935056
+observed show rate,,,0.7855782823183222,

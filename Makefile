@@ -29,6 +29,7 @@ clinic:
 figures:
 	$(PY) scripts/11_figures.py
 	$(PY) scripts/12_latex_tables.py
+	$(PY) scripts/15_hand_score_origin.py
 
 test:
 	$(PY) -m pytest -q
