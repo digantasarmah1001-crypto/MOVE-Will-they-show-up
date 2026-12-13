@@ -5,8 +5,8 @@ threshold,strategy,version,net benefit
 0.05,MOVE C,level updated,0.1481463892690466
 0.05,logistic regression,as fitted,0.1524139896126996
 0.05,logistic regression,level updated,0.1530723700400209
-0.05,LightGBM + isotonic,as fitted,0.1535429501487292
-0.05,LightGBM + isotonic,level updated,0.15434164115892224
+0.05,LightGBM + isotonic,as fitted,0.1544171930112378
+0.05,LightGBM + isotonic,level updated,0.15441935163558967
 0.05,"hierarchical Bayes, online",as fitted,0.1526557555401094
 0.05,"hierarchical Bayes, online",level updated,0.1534155913119687
 0.06,remind everyone,,0.13918883305961668
@@ -15,8 +15,8 @@ threshold,strategy,version,net benefit
 0.06,MOVE C,level updated,0.13902215970274548
 0.06,logistic regression,as fitted,0.14703207982170316
 0.06,logistic regression,level updated,0.14713679606685784
-0.06,LightGBM + isotonic,as fitted,0.1478523570754149
-0.06,LightGBM + isotonic,level updated,0.14824853353625014
+0.06,LightGBM + isotonic,as fitted,0.14821188285044598
+0.06,LightGBM + isotonic,level updated,0.14821188285044598
 0.06,"hierarchical Bayes, online",as fitted,0.14789511620885304
 0.06,"hierarchical Bayes, online",level updated,0.14830961801259038
 0.07,remind everyone,,0.1299327990064943
@@ -25,8 +25,8 @@ threshold,strategy,version,net benefit
 0.07,MOVE C,level updated,0.12979432209377093
 0.07,logistic regression,as fitted,0.14145460735621113
 0.07,logistic regression,level updated,0.14157456187933457
-0.07,LightGBM + isotonic,as fitted,0.14186430497379082
-0.07,LightGBM + isotonic,level updated,0.14207775346346635
+0.07,LightGBM + isotonic,as fitted,0.14186651002017175
+0.07,LightGBM + isotonic,level updated,0.14186651002017175
 0.07,"hierarchical Bayes, online",as fitted,0.1425218498045888
 0.07,"hierarchical Bayes, online",level updated,0.1426951664501311
 0.08,remind everyone,,0.12047554682178227
@@ -35,8 +35,8 @@ threshold,strategy,version,net benefit
 0.08,MOVE C,level updated,0.12031327458246104
 0.08,logistic regression,as fitted,0.13562749426697526
 0.08,logistic regression,level updated,0.1355294176388141
-0.08,LightGBM + isotonic,as fitted,0.1357041723580831
-0.08,LightGBM + isotonic,level updated,0.13593242341998552
+0.08,LightGBM + isotonic,as fitted,0.13538319430228288
+0.08,LightGBM + isotonic,level updated,0.1359466891113544
 0.08,"hierarchical Bayes, online",as fitted,0.136542281726006
 0.08,"hierarchical Bayes, online",level updated,0.1366564072569572
 0.09,remind everyone,,0.11081044294070297
@@ -45,8 +45,8 @@ threshold,strategy,version,net benefit
 0.09,MOVE C,level updated,0.11087804820886603
 0.09,logistic regression,as fitted,0.1295497218719268
 0.09,logistic regression,level updated,0.1295073559038779
-0.09,LightGBM + isotonic,as fitted,0.12931851185480914
-0.09,LightGBM + isotonic,level updated,0.12969665065473449
+0.09,LightGBM + isotonic,as fitted,0.1295222290628738
+0.09,LightGBM + isotonic,level updated,0.12959974977036745
 0.09,"hierarchical Bayes, online",as fitted,0.13044166070989138
 0.09,"hierarchical Bayes, online",level updated,0.1304998012405116
 0.1,remind everyone,,0.10093055897337742
@@ -55,8 +55,8 @@ threshold,strategy,version,net benefit
 0.1,MOVE C,level updated,0.10076194642678114
 0.1,logistic regression,as fitted,0.12337425605410185
 0.1,logistic regression,level updated,0.12324665737019112
-0.1,LightGBM + isotonic,as fitted,0.12314640126140414
-0.1,LightGBM + isotonic,level updated,0.12341526991678743
+0.1,LightGBM + isotonic,as fitted,0.12307804482359481
+0.1,LightGBM + isotonic,level updated,0.12334691347897811
 0.1,"hierarchical Bayes, online",as fitted,0.12424466136220708
 0.1,"hierarchical Bayes, online",level updated,0.1239940210902396
 0.11,remind everyone,,0.09082865514161763
@@ -65,8 +65,8 @@ threshold,strategy,version,net benefit
 0.11,MOVE C,level updated,0.09079916202687743
 0.11,logistic regression,as fitted,0.11699549953502263
 0.11,logistic regression,level updated,0.11669181261918214
-0.11,LightGBM + isotonic,as fitted,0.11681623669699233
-0.11,LightGBM + isotonic,level updated,0.11727614495497232
+0.11,LightGBM + isotonic,as fitted,0.11674526888964876
+0.11,LightGBM + isotonic,level updated,0.11698029214773469
 0.11,"hierarchical Bayes, online",as fitted,0.11760794249579953
 0.11,"hierarchical Bayes, online",level updated,0.11746600688111232
 0.12,remind everyone,,0.08049716258640874
@@ -75,8 +75,8 @@ threshold,strategy,version,net benefit
 0.12,MOVE C,level updated,0.07894050007084213
 0.12,logistic regression,as fitted,0.11047829620957338
 0.12,logistic regression,level updated,0.11031237649234532
-0.12,LightGBM + isotonic,as fitted,0.11050439594037331
-0.12,LightGBM + isotonic,level updated,0.110877249237515
+0.12,LightGBM + isotonic,as fitted,0.11060879486357299
+0.12,LightGBM + isotonic,level updated,0.11060879486357299
 0.12,"hierarchical Bayes, online",as fitted,0.11116621054279983
 0.12,"hierarchical Bayes, online",level updated,0.11100961215800033
 0.13,remind everyone,,0.06992816445521803
@@ -85,8 +85,8 @@ threshold,strategy,version,net benefit
 0.13,MOVE C,level updated,0.06743669015299585
 0.13,logistic regression,as fitted,0.10385888591263387
 0.13,logistic regression,level updated,0.10355151765434646
-0.13,LightGBM + isotonic,as fitted,0.10406678376831598
-0.13,LightGBM + isotonic,level updated,0.10441988012637927
+0.13,LightGBM + isotonic,as fitted,0.1040908263774765
+0.13,LightGBM + isotonic,level updated,0.10378204384806203
 0.13,"hierarchical Bayes, online",as fitted,0.10446277968390097
 0.13,"hierarchical Bayes, online",level updated,0.1046136352707905
 0.14,remind everyone,,0.05911337566981359
@@ -95,8 +95,8 @@ threshold,strategy,version,net benefit
 0.14,MOVE C,level updated,0.055342007924259785
 0.14,logistic regression,as fitted,0.09703212243877965
 0.14,logistic regression,level updated,0.09701876908813784
-0.14,LightGBM + isotonic,as fitted,0.09736595620482515
-0.14,LightGBM + isotonic,level updated,0.09795350363306517
+0.14,LightGBM + isotonic,as fitted,0.09742127722891267
+0.14,LightGBM + isotonic,level updated,0.09728297466869382
 0.14,"hierarchical Bayes, online",as fitted,0.09803362373691608
 0.14,"hierarchical Bayes, online",level updated,0.09807654522112194
 0.15,remind everyone,,0.04804412126592905
@@ -105,8 +105,8 @@ threshold,strategy,version,net benefit
 0.15,MOVE C,level updated,0.04432874782264641
 0.15,logistic regression,as fitted,0.09057549687088354
 0.15,logistic regression,level updated,0.09010986890039421
-0.15,LightGBM + isotonic,as fitted,0.09084329326841885
-0.15,LightGBM + isotonic,level updated,0.09128238285717043
+0.15,LightGBM + isotonic,as fitted,0.09063098621451698
+0.15,LightGBM + isotonic,level updated,0.09063098621451698
 0.15,"hierarchical Bayes, online",as fitted,0.0914729766896505
 0.15,"hierarchical Bayes, online",level updated,0.09119552997148332
 0.16,remind everyone,,0.03671131318576151
@@ -115,8 +115,8 @@ threshold,strategy,version,net benefit
 0.16,MOVE C,level updated,0.03320560444668393
 0.16,logistic regression,as fitted,0.0837581197682912
 0.16,logistic regression,level updated,0.08272496103683045
-0.16,LightGBM + isotonic,as fitted,0.08419950705243133
-0.16,LightGBM + isotonic,level updated,0.08492213225212979
+0.16,LightGBM + isotonic,as fitted,0.08382061708285972
+0.16,LightGBM + isotonic,level updated,0.08394561171199674
 0.16,"hierarchical Bayes, online",as fitted,0.08463112913117014
 0.16,"hierarchical Bayes, online",level updated,0.08428934694212357
 0.17,remind everyone,,0.025105425392818903
@@ -125,8 +125,8 @@ threshold,strategy,version,net benefit
 0.17,MOVE C,level updated,0.022240384719914835
 0.17,logistic regression,as fitted,0.0768515782430847
 0.17,logistic regression,level updated,0.07626947787870372
-0.17,LightGBM + isotonic,as fitted,0.07729927173215871
-0.17,LightGBM + isotonic,level updated,0.07834487815917923
+0.17,LightGBM + isotonic,as fitted,0.07698450268961991
+0.17,LightGBM + isotonic,level updated,0.07736400445519259
 0.17,"hierarchical Bayes, online",as fitted,0.0776120642030018
 0.17,"hierarchical Bayes, online",level updated,0.07701464540797921
 0.18,remind everyone,,0.01321646716590208
@@ -135,8 +135,8 @@ threshold,strategy,version,net benefit
 0.18,MOVE C,level updated,0.012044070895962848
 0.18,logistic regression,as fitted,0.06950449251847125
 0.18,logistic regression,level updated,0.06890729066424452
-0.18,LightGBM + isotonic,as fitted,0.07070389791749612
-0.18,LightGBM + isotonic,level updated,0.0715801941056077
+0.18,LightGBM + isotonic,as fitted,0.06987061626829869
+0.18,LightGBM + isotonic,level updated,0.06968455337904213
 0.18,"hierarchical Bayes, online",as fitted,0.0707979297002387
 0.18,"hierarchical Bayes, online",level updated,0.07062587154458208
 0.19,remind everyone,,0.0010339544148638136
@@ -145,8 +145,8 @@ threshold,strategy,version,net benefit
 0.19,MOVE C,level updated,0.004402154594919756
 0.19,logistic regression,as fitted,0.06312084101710329
 0.19,logistic regression,level updated,0.06219726959070192
-0.19,LightGBM + isotonic,as fitted,0.0639583339662633
-0.19,LightGBM + isotonic,level updated,0.0646854439269609
+0.19,LightGBM + isotonic,as fitted,0.06437353603295692
+0.19,LightGBM + isotonic,level updated,0.06380339270722887
 0.19,"hierarchical Bayes, online",as fitted,0.06429606540343968
 0.19,"hierarchical Bayes, online",level updated,0.06429859712335856
 0.2,remind everyone,,-0.011453121154950396
@@ -155,8 +155,8 @@ threshold,strategy,version,net benefit
 0.2,MOVE C,level updated,-0.003629726847674514
 0.2,logistic regression,as fitted,0.05612747108522681
 0.2,logistic regression,level updated,0.057009269132966944
-0.2,LightGBM + isotonic,as fitted,0.05754244934787958
-0.2,LightGBM + isotonic,level updated,0.058178164219506195
+0.2,LightGBM + isotonic,as fitted,0.05793208104339267
+0.2,LightGBM + isotonic,level updated,0.05795258797473546
 0.2,"hierarchical Bayes, online",as fitted,0.058403740464276925
 0.2,"hierarchical Bayes, online",level updated,0.05854728898367648
 0.21,remind everyone,,-0.024256325220202934
@@ -165,8 +165,8 @@ threshold,strategy,version,net benefit
 0.21,MOVE C,level updated,0.011240913352763867
 0.21,logistic regression,as fitted,0.049991226148362204
 0.21,logistic regression,level updated,0.050858747218585194
-0.21,LightGBM + isotonic,as fitted,0.05035464012152565
-0.21,LightGBM + isotonic,level updated,0.052018037792976556
+0.21,LightGBM + isotonic,as fitted,0.05195366160344475
+0.21,LightGBM + isotonic,level updated,0.05163645312115495
 0.21,"hierarchical Bayes, online",as fitted,0.05228800245875512
 0.21,"hierarchical Bayes, online",level updated,0.05198481137257304
 0.22,remind everyone,,-0.03738781656917989
@@ -175,8 +175,8 @@ threshold,strategy,version,net benefit
 0.22,MOVE C,level updated,0.009249151854352414
 0.22,logistic regression,as fitted,0.04524460036723182
 0.22,logistic regression,level updated,0.04552433594349762
-0.22,LightGBM + isotonic,as fitted,0.044359121588225026
-0.22,LightGBM + isotonic,level updated,0.04744041947716789
+0.22,LightGBM + isotonic,as fitted,0.04580091660724915
+0.22,LightGBM + isotonic,level updated,0.046319373897095166
 0.22,"hierarchical Bayes, online",as fitted,0.04636143939728551
 0.22,"hierarchical Bayes, online",level updated,0.046603316023380005
 0.23,remind everyone,,-0.05086038561553288
@@ -185,8 +185,8 @@ threshold,strategy,version,net benefit
 0.23,MOVE C,level updated,0.0074719800747197985
 0.23,logistic regression,as fitted,0.03955494099862897
 0.23,logistic regression,level updated,0.04083808898836377
-0.23,LightGBM + isotonic,as fitted,0.038871021522157594
-0.23,LightGBM + isotonic,level updated,0.04117685284119538
+0.23,LightGBM + isotonic,as fitted,0.04002473615302752
+0.23,LightGBM + isotonic,level updated,0.04160030765723489
 0.23,"hierarchical Bayes, online",as fitted,0.04109269452555483
 0.23,"hierarchical Bayes, online",level updated,0.040904669934281934
 0.24,remind everyone,,-0.06468749595257939
@@ -195,8 +195,8 @@ threshold,strategy,version,net benefit
 0.24,MOVE C,level updated,0.005536871462554343
 0.24,logistic regression,as fitted,0.03499130074386195
 0.24,logistic regression,level updated,0.03598858519442731
-0.24,LightGBM + isotonic,as fitted,0.03446459640200493
-0.24,LightGBM + isotonic,level updated,0.03652824128239557
+0.24,LightGBM + isotonic,as fitted,0.03645700667878375
+0.24,LightGBM + isotonic,level updated,0.03663617249998922
 0.24,"hierarchical Bayes, online",as fitted,0.03584611598720368
 0.24,"hierarchical Bayes, online",level updated,0.03629942710109702
 0.25,remind everyone,,-0.07888332923194707
@@ -205,8 +205,8 @@ threshold,strategy,version,net benefit
 0.25,MOVE C,level updated,0.0044705110327290624
 0.25,logistic regression,as fitted,0.030610012851010313
 0.25,logistic regression,level updated,0.0317447297186449
-0.25,LightGBM + isotonic,as fitted,0.030992808902742454
-0.25,LightGBM + isotonic,level updated,0.03210018319525333
+0.25,LightGBM + isotonic,as fitted,0.0314166188171602
+0.25,LightGBM + isotonic,level updated,0.030979137615180605
 0.25,"hierarchical Bayes, online",as fitted,0.03066469800125775
 0.25,"hierarchical Bayes, online",level updated,0.03188144259426352
 0.26,remind everyone,,-0.09346283368102748
@@ -215,8 +215,8 @@ threshold,strategy,version,net benefit
 0.26,MOVE C,level updated,0.0034972631560278205
 0.26,logistic regression,as fitted,0.026348635568551902
 0.26,logistic regression,level updated,0.027648885863962552
-0.26,LightGBM + isotonic,as fitted,0.025388689485154093
-0.26,LightGBM + isotonic,level updated,0.027901619936727802
+0.26,LightGBM + isotonic,as fitted,0.026305404740315737
+0.26,LightGBM + isotonic,level updated,0.027795205590300322
 0.26,"hierarchical Bayes, online",as fitted,0.026445073570001795
 0.26,"hierarchical Bayes, online",level updated,0.027745323865412456
 0.27,remind everyone,,-0.10844177660816484
@@ -225,8 +225,8 @@ threshold,strategy,version,net benefit
 0.27,MOVE C,level updated,0.0025900535202816348
 0.27,logistic regression,as fitted,0.02266830572295079
 0.27,logistic regression,level updated,0.02371724930697808
-0.27,LightGBM + isotonic,as fitted,0.021898031671691326
-0.27,LightGBM + isotonic,level updated,0.02521734538054684
+0.27,LightGBM + isotonic,as fitted,0.021483398374952088
+0.27,LightGBM + isotonic,level updated,0.0239633324830916
 0.27,"hierarchical Bayes, online",as fitted,0.023146988065527778
 0.27,"hierarchical Bayes, online",level updated,0.022957088262956154
 0.28,remind everyone,,-0.12383680128327823
@@ -235,8 +235,8 @@ threshold,strategy,version,net benefit
 0.28,MOVE C,level updated,0.0017727102871881787
 0.28,logistic regression,as fitted,0.01878434910999918
 0.28,logistic regression,level updated,0.02056161649304131
-0.28,LightGBM + isotonic,as fitted,0.018713714124262874
-0.28,LightGBM + isotonic,level updated,0.02269205880476489
+0.28,LightGBM + isotonic,as fitted,0.019994258059223998
+0.28,LightGBM + isotonic,level updated,0.02001020789471284
 0.28,"hierarchical Bayes, online",as fitted,0.019549941213463467
 0.28,"hierarchical Bayes, online",level updated,0.01915347387416946
 0.29,remind everyone,,-0.1396654886252962
@@ -245,8 +245,8 @@ threshold,strategy,version,net benefit
 0.29,MOVE C,level updated,0.000626761141040319
 0.29,logistic regression,as fitted,0.015622238062944153
 0.29,logistic regression,level updated,0.017013243434027176
-0.29,LightGBM + isotonic,as fitted,0.015604330601771573
-0.29,LightGBM + isotonic,level updated,0.017845651548533268
+0.29,LightGBM + isotonic,as fitted,0.01594572768412626
+0.29,LightGBM + isotonic,level updated,0.01590471382144067
 0.29,"hierarchical Bayes, online",as fitted,0.016048551170859134
 0.29,"hierarchical Bayes, online",level updated,0.01536980062641455
 0.3,remind everyone,,-0.1559464241770862
@@ -255,8 +255,8 @@ threshold,strategy,version,net benefit
 0.3,MOVE C,level updated,0.00022850580639113098
 0.3,logistic regression,as fitted,0.012995535348090514
 0.3,logistic regression,level updated,0.015585267820523337
-0.3,LightGBM + isotonic,as fitted,0.01414392350328696
-0.3,LightGBM + isotonic,level updated,0.014870454785145945
+0.3,LightGBM + isotonic,as fitted,0.011765119467522872
+0.3,LightGBM + isotonic,level updated,0.012011202643636398
 0.3,"hierarchical Bayes, online",as fitted,0.012796325157903372
 0.3,"hierarchical Bayes, online",level updated,0.013159590798832863
 0.31,remind everyone,,-0.17269927090429038
@@ -265,8 +265,8 @@ threshold,strategy,version,net benefit
 0.31,MOVE C,level updated,0.00030968438346653794
 0.31,logistic regression,as fitted,0.010144095370902028
 0.31,logistic regression,level updated,0.012185278044268815
-0.31,LightGBM + isotonic,as fitted,0.012485451966822759
-0.31,LightGBM + isotonic,level updated,0.011598007082915758
+0.31,LightGBM + isotonic,as fitted,0.007463334201162887
+0.31,LightGBM + isotonic,level updated,0.008351373488876919
 0.31,"hierarchical Bayes, online",as fitted,0.00920909818243203
 0.31,"hierarchical Bayes, online",level updated,0.01155283239358091
 0.32,remind everyone,,-0.18994484841758874
@@ -275,8 +275,8 @@ threshold,strategy,version,net benefit
 0.32,MOVE C,level updated,0.00015923029042639914
 0.32,logistic regression,as fitted,0.00806284288795495
 0.32,logistic regression,level updated,0.009440426158159099
-0.32,LightGBM + isotonic,as fitted,0.009095427195568571
-0.32,LightGBM + isotonic,level updated,0.008552596660024024
+0.32,LightGBM + isotonic,as fitted,0.004564601658890105
+0.32,LightGBM + isotonic,level updated,0.007056796962079053
 0.32,"hierarchical Bayes, online",as fitted,0.0071098737255545184
 0.32,"hierarchical Bayes, online",level updated,0.010646716237146976
 0.33,remind everyone,,-0.2077052192894931
@@ -285,8 +285,8 @@ threshold,strategy,version,net benefit
 0.33,MOVE C,level updated,0.0002626111506286124
 0.33,logistic regression,as fitted,0.006957665123647601
 0.33,logistic regression,level updated,0.0065891525066815795
-0.33,LightGBM + isotonic,as fitted,0.006916651260962022
-0.33,LightGBM + isotonic,level updated,0.00664240931345242
+0.33,LightGBM + isotonic,as fitted,0.0007039692849018795
+0.33,LightGBM + isotonic,level updated,0.004361548830370325
 0.33,"hierarchical Bayes, online",as fitted,0.0067574929878537636
 0.33,"hierarchical Bayes, online",level updated,0.008201548242709009
 0.34,remind everyone,,-0.22600378321812176
@@ -295,8 +295,8 @@ threshold,strategy,version,net benefit
 0.34,MOVE C,level updated,0.00029206841609433584
 0.34,logistic regression,as fitted,0.004797379089889941
 0.34,logistic regression,level updated,0.006388219824361231
-0.34,LightGBM + isotonic,as fitted,0.004898049480118213
-0.34,LightGBM + isotonic,level updated,0.004648237771033273
+0.34,LightGBM + isotonic,as fitted,-0.003293537458085101
+0.34,LightGBM + isotonic,level updated,0.00586746805268665
 0.34,"hierarchical Bayes, online",as fitted,0.00619930748714277
 0.34,"hierarchical Bayes, online",level updated,0.00673248770205541
 0.35,remind everyone,,-0.24486537988301588
@@ -305,8 +305,8 @@ threshold,strategy,version,net benefit
 0.35,MOVE C,level updated,0.0005457998649697443
 0.35,logistic regression,as fitted,0.0020191440091366286
 0.35,logistic regression,level updated,0.0047449884214710745
-0.35,LightGBM + isotonic,as fitted,0.002612267561820508
-0.35,LightGBM + isotonic,level updated,0.003732261504388488
+0.35,LightGBM + isotonic,as fitted,-0.0012777395682817636
+0.35,LightGBM + isotonic,level updated,0.004568313320671621
 0.35,"hierarchical Bayes, online",as fitted,0.004022513455701874
 0.35,"hierarchical Bayes, online",level updated,0.0057230113008966315
 0.36,remind everyone,,-0.26431640144368795
@@ -315,8 +315,8 @@ threshold,strategy,version,net benefit
 0.36,MOVE C,level updated,0.000792080223115413
 0.36,logistic regression,as fitted,0.0008894881469936838
 0.36,logistic regression,level updated,0.002853026823066201
-0.36,LightGBM + isotonic,as fitted,0.001099684193257321
-0.36,LightGBM + isotonic,level updated,0.003716881305881388
+0.36,LightGBM + isotonic,as fitted,-0.004229554589451225
+0.36,LightGBM + isotonic,level updated,0.0032708555491756212
 0.36,"hierarchical Bayes, online",as fitted,0.003134997129029612
 0.36,"hierarchical Bayes, online",level updated,0.0034707981297678616
 0.37,remind everyone,,-0.28438491575231795
@@ -325,8 +325,8 @@ threshold,strategy,version,net benefit
 0.37,MOVE C,level updated,0.0006998397204286794
 0.37,logistic regression,as fitted,0.0003984203803742835
 0.37,logistic regression,level updated,0.0020578542849070316
-0.37,LightGBM + isotonic,as fitted,0.0001341088208449398
-0.37,LightGBM + isotonic,level updated,0.0032166586591982384
+0.37,LightGBM + isotonic,as fitted,0.0019322086420765763
+0.37,LightGBM + isotonic,level updated,0.0019322086420765763
 0.37,"hierarchical Bayes, online",as fitted,0.0024413013503326027
 0.37,"hierarchical Bayes, online",level updated,0.0029347697299464993
 0.38,remind everyone,,-0.30510080149025864
@@ -335,8 +335,8 @@ threshold,strategy,version,net benefit
 0.38,MOVE C,level updated,0.0006165309681123832
 0.38,logistic regression,as fitted,-0.0008943668121115238
 0.38,logistic regression,level updated,0.0015241280585095813
-0.38,LightGBM + isotonic,as fitted,-0.0005927164671981681
-0.38,LightGBM + isotonic,level updated,0.0020903839691364056
+0.38,LightGBM + isotonic,as fitted,0.0005503795766840189
+0.38,LightGBM + isotonic,level updated,0.0012767218545674888
 0.38,"hierarchical Bayes, online",as fitted,0.0007461876953119807
 0.38,"hierarchical Bayes, online",level updated,0.0016908295649090692
 0.39,remind everyone,,-0.3264958965966563
@@ -345,8 +345,8 @@ threshold,strategy,version,net benefit
 0.39,MOVE C,level updated,0.0007550584884576233
 0.39,logistic regression,as fitted,-0.0009614725186949253
 0.39,logistic regression,level updated,0.0013985054817380724
-0.39,LightGBM + isotonic,as fitted,-0.0007537137716482634
-0.39,LightGBM + isotonic,level updated,0.001828142502329721
+0.39,LightGBM + isotonic,as fitted,-0.0008767553597050266
+0.39,LightGBM + isotonic,level updated,0.00034626457841110936
 0.39,"hierarchical Bayes, online",as fitted,0.0006246209579493566
 0.39,"hierarchical Bayes, online",level updated,0.00048813220179896324
 0.4,remind everyone,,-0.34860416153993395
@@ -355,8 +355,8 @@ threshold,strategy,version,net benefit
 0.4,MOVE C,level updated,0.0009433188417685178
 0.4,logistic regression,as fitted,-0.0015448554944904743
 0.4,logistic regression,level updated,0.0011210455800727305
-0.4,LightGBM + isotonic,as fitted,-0.00017772673830421503
-0.4,LightGBM + isotonic,level updated,0.0009023049790829277
+0.4,LightGBM + isotonic,as fitted,-0.002351461460640365
+0.4,LightGBM + isotonic,level updated,-0.0006015366527219564
 0.4,"hierarchical Bayes, online",as fitted,-0.0005058376397889216
 0.4,"hierarchical Bayes, online",level updated,0.0004648237771033268
 0.41,remind everyone,,-0.37146185919315305
@@ -365,8 +365,8 @@ threshold,strategy,version,net benefit
 0.41,MOVE C,level updated,0.0009766860520889961
 0.41,logistic regression,as fitted,-0.0014333997433505356
 0.41,logistic regression,level updated,0.0011330948504662405
-0.41,LightGBM + isotonic,as fitted,-0.0008286190562918711
-0.41,LightGBM + isotonic,level updated,0.0006186836913588679
+0.41,LightGBM + isotonic,as fitted,-0.001609272747748055
+0.41,LightGBM + isotonic,level updated,-0.0015925891425878174
 0.41,"hierarchical Bayes, online",as fitted,-0.0011560348075615643
 0.41,"hierarchical Bayes, online",level updated,0.0002148014164380815
 0.42,remind everyone,,-0.3951077533171729
@@ -375,8 +375,8 @@ threshold,strategy,version,net benefit
 0.42,MOVE C,level updated,0.000895233623447484
 0.42,logistic regression,as fitted,-0.0015005416658416713
 0.42,logistic regression,level updated,0.0005713655353440537
-0.42,LightGBM + isotonic,as fitted,-0.0009998896868520812
-0.42,LightGBM + isotonic,level updated,0.0004398383205247521
+0.42,LightGBM + isotonic,as fitted,-0.002637615652021416
+0.42,LightGBM + isotonic,level updated,0.00020648358455503053
 0.42,"hierarchical Bayes, online",as fitted,-0.0009107906058454604
 0.42,"hierarchical Bayes, online",level updated,2.9699693668875962e-05
 0.43,remind everyone,,-0.4195833279367724
@@ -385,8 +385,8 @@ threshold,strategy,version,net benefit
 0.43,MOVE C,level updated,0.0004972031423814232
 0.43,logistic regression,as fitted,-0.001328273517852541
 0.43,logistic regression,level updated,7.411276941430859e-05
-0.43,LightGBM + isotonic,as fitted,-0.0012268181733145066
-0.43,LightGBM + isotonic,level updated,0.00046914102580707416
+0.43,LightGBM + isotonic,as fitted,-0.0035516566002817707
+0.43,LightGBM + isotonic,level updated,-0.0001431887486742431
 0.43,"hierarchical Bayes, online",as fitted,-0.0010008821578184623
 0.43,"hierarchical Bayes, online",level updated,-0.00018995894296482577
 0.44,remind everyone,,-0.4449330302213576
@@ -395,8 +395,8 @@ threshold,strategy,version,net benefit
 0.44,MOVE C,level updated,0.00026659010745632024
 0.44,logistic regression,as fitted,-0.0009140232255645262
 0.44,logistic regression,level updated,3.5154739444790815e-05
-0.44,LightGBM + isotonic,as fitted,-0.001661061438766303
-0.44,LightGBM + isotonic,level updated,0.00023143536801153175
+0.44,LightGBM + isotonic,as fitted,-0.004646284729953007
+0.44,LightGBM + isotonic,level updated,-0.0004335751198190696
 0.44,"hierarchical Bayes, online",as fitted,-0.0010751491146864763
 0.44,"hierarchical Bayes, online",level updated,0.000249012737733926
 0.45,remind everyone,,-0.4712045398617461
@@ -405,8 +405,8 @@ threshold,strategy,version,net benefit
 0.45,MOVE C,level updated,0.0002274405112564411
 0.45,logistic regression,as fitted,-0.0014280281280527338
 0.45,logistic regression,level updated,0.00038403889605595823
-0.45,LightGBM + isotonic,as fitted,-0.0014168425291384834
-0.45,LightGBM + isotonic,level updated,0.0008351913855974227
+0.45,LightGBM + isotonic,as fitted,-0.0014019283972528172
+0.45,LightGBM + isotonic,level updated,-0.000734520995369162
 0.45,"hierarchical Bayes, online",as fitted,-0.0010290751001111092
 0.45,"hierarchical Bayes, online",level updated,0.0004996234181698871
 0.46,remind everyone,,-0.49844906837770436
@@ -415,8 +415,8 @@ threshold,strategy,version,net benefit
 0.46,MOVE C,level updated,0.00016101738683971478
 0.46,logistic regression,as fitted,-0.0014704229288758858
 0.46,logistic regression,level updated,0.000511913767594187
-0.46,LightGBM + isotonic,as fitted,-0.0008020488702959373
-0.46,LightGBM + isotonic,level updated,0.0002536783358701169
+0.46,LightGBM + isotonic,as fitted,-0.0010466130144581468
+0.46,LightGBM + isotonic,level updated,-0.0010466130144581468
 0.46,"hierarchical Bayes, online",as fitted,-0.000527104087107368
 0.46,"hierarchical Bayes, online",level updated,0.0009600281932330158
 0.47,remind everyone,,-0.526721692309359
@@ -425,8 +425,8 @@ threshold,strategy,version,net benefit
 0.47,MOVE C,level updated,0.0001741154547973064
 0.47,logistic regression,as fitted,-0.0013728036302685397
 0.47,logistic regression,level updated,0.0007831326233549961
-0.47,LightGBM + isotonic,as fitted,-0.0007096172091072438
-0.47,LightGBM + isotonic,level updated,9.595696175496064e-05
+0.47,LightGBM + isotonic,as fitted,-0.0013704820908712427
+0.47,LightGBM + isotonic,level updated,-0.0013341113069802492
 0.47,"hierarchical Bayes, online",as fitted,-0.00011685081633063579
 0.47,"hierarchical Bayes, online",level updated,0.0007970618597387807
 0.48,remind everyone,,-0.5560817248537699
@@ -435,8 +435,8 @@ threshold,strategy,version,net benefit
 0.48,MOVE C,level updated,0.00026501265119918227
 0.48,logistic regression,as fitted,-0.0007981928661118223
 0.48,logistic regression,level updated,0.0008896853290258256
-0.48,LightGBM + isotonic,as fitted,-0.0006467570654265747
-0.48,LightGBM + isotonic,level updated,-0.00015459071319952257
+0.48,LightGBM + isotonic,as fitted,-0.0017068076702233034
+0.48,LightGBM + isotonic,level updated,-0.0016689487200519924
 0.48,"hierarchical Bayes, online",as fitted,0.0004196033643987062
 0.48,"hierarchical Bayes, online",level updated,0.000533180214912641
 0.49,remind everyone,,-0.5865931312234516
@@ -445,8 +445,8 @@ threshold,strategy,version,net benefit
 0.49,MOVE C,level updated,0.00012947513514469854
 0.49,logistic regression,as fitted,-0.000582236011458147
 0.49,logistic regression,level updated,7.076901796728955e-05
-0.49,LightGBM + isotonic,as fitted,8.604869230113546e-05
-0.49,LightGBM + isotonic,level updated,5.1468376703482456e-05
+0.49,LightGBM + isotonic,as fitted,-0.0020563224879813296
+0.49,LightGBM + isotonic,level updated,-0.002016917012067726
 0.49,"hierarchical Bayes, online",as fitted,0.00032971928825668655
 0.49,"hierarchical Bayes, online",level updated,0.0007109069532168544
 0.5,remind everyone,,-0.6183249938479207
@@ -455,7 +455,7 @@ threshold,strategy,version,net benefit
 0.5,MOVE C,level updated,8.202772537117546e-05
 0.5,logistic regression,as fitted,-8.202772537117546e-05
 0.5,logistic regression,level updated,0.00016405545074235091
-0.5,LightGBM + isotonic,as fitted,-0.00041013862685587726
-0.5,LightGBM + isotonic,level updated,-4.101386268558773e-05
+0.5,LightGBM + isotonic,as fitted,-0.002419817898449676
+0.5,LightGBM + isotonic,level updated,-0.0023788040357640883
 0.5,"hierarchical Bayes, online",as fitted,0.00016405545074235091
 0.5,"hierarchical Bayes, online",level updated,0.000615207940283816
